@@ -8,6 +8,14 @@
         "cwd": ".github/hooks",
         "timeoutSec": 10
       }
+    ],
+    "agentStop": [
+      {
+        "type": "command",
+        "bash": "./scripts/kvalitetsport.sh",
+        "cwd": ".github/hooks",
+        "timeoutSec": 300
+      }
     ]
   }
 }
